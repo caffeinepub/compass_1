@@ -1,0 +1,22 @@
+{
+  "overview": "A retro terminal-style portfolio hub called 'Compass' featuring ASCII art hero, dark theme, monospace typography, and multiple content pages — an exact replica of harshulmoon.github.io.",
+  "features": [
+    "ASCII art hero banner with terminal aesthetic",
+    "Dark background with green/cyan terminal-style text",
+    "Monospace typography throughout",
+    "Multi-page navigation with client-side routing",
+    "Game/content embed pages",
+    "Blinking cursor and retro visual effects",
+    "Hover effects with terminal-style color inversions"
+  ],
+  "category": "portfolio",
+  "tags": [
+    "portfolio",
+    "retro",
+    "terminal",
+    "ascii-art",
+    "dark-theme",
+    "compass"
+  ],
+  "last_updated": "2026-04-07T20:54:38.608Z"
+}
